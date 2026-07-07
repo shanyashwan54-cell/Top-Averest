@@ -1,0 +1,14 @@
+<!doctype html>
+<style>
+ button {
+   background-color: Green;
+}
+</style>
+
+<button oneclick ="greeting()"> Hello. </button>
+
+<script>
+ function greeting() {
+alert("No")
+}
+</script>
